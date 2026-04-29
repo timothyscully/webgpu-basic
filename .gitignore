@@ -1,0 +1,28 @@
+# Rust build output
+/target/
+
+# wasm-pack output; regenerate with `wasm-pack build --target web`
+/pkg/
+
+# Local tool metadata
+/.codex
+
+# Large local data/assets used while experimenting
+/resources/*.ply
+/resources/*.obj
+/resources/*.glb
+/resources/*.gltf
+
+# Logs and crash dumps
+*.log
+*.pid
+*.stackdump
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
